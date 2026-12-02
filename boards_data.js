@@ -706,7 +706,7 @@ window.GBOARDS={
         "date": "2026-11-16",
         "stage": "done",
         "note": "카테고리: 선물 고르기",
-        "img": "img/blog/lb_p1.png",
+        "img": "asset_blog_lb_p1.png",
         "url": "https://blog.naver.com/pmh352888/224478576224",
         "group": "lb",
         "kind": "글"
@@ -717,7 +717,7 @@ window.GBOARDS={
         "date": "2026-11-17",
         "stage": "done",
         "note": "카테고리: 선물 고르기",
-        "img": "img/blog/lb_p2.png",
+        "img": "asset_blog_lb_p2.png",
         "url": "https://blog.naver.com/pmh352888/224478577070",
         "group": "lb",
         "kind": "글"
@@ -728,7 +728,7 @@ window.GBOARDS={
         "date": "2026-11-18",
         "stage": "done",
         "note": "카테고리: 선물 고르기",
-        "img": "img/blog/lb_p3.png",
+        "img": "asset_blog_lb_p3.png",
         "url": "https://blog.naver.com/pmh352888/224478577700",
         "group": "lb",
         "kind": "글"
@@ -739,7 +739,7 @@ window.GBOARDS={
         "date": "2026-11-19",
         "stage": "done",
         "note": "카테고리: 옷·잠옷",
-        "img": "img/blog/lb_p4.png",
+        "img": "asset_blog_lb_p4.png",
         "url": "https://blog.naver.com/pmh352888/224478578078",
         "group": "lb",
         "kind": "글"
@@ -750,7 +750,7 @@ window.GBOARDS={
         "date": "2026-11-20",
         "stage": "done",
         "note": "카테고리: 0~2세",
-        "img": "img/blog/lb_p5.png",
+        "img": "asset_blog_lb_p5.png",
         "url": "https://blog.naver.com/pmh352888/224478578505",
         "group": "lb",
         "kind": "글"
@@ -761,7 +761,7 @@ window.GBOARDS={
         "date": "2026-11-21",
         "stage": "done",
         "note": "카테고리: 0~2세",
-        "img": "img/blog/lb_p6.png",
+        "img": "asset_blog_lb_p6.png",
         "url": "https://blog.naver.com/pmh352888/224478578901",
         "group": "lb",
         "kind": "글"
@@ -772,7 +772,7 @@ window.GBOARDS={
         "date": "2026-11-22",
         "stage": "done",
         "note": "카테고리: 어린이집·학교 준비물",
-        "img": "img/blog/lb_p7.png",
+        "img": "asset_blog_lb_p7.png",
         "url": "https://blog.naver.com/pmh352888/224478579352",
         "group": "lb",
         "kind": "글"
